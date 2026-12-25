@@ -1,67 +1,102 @@
-<h1 align="center">Hi 👋, I'm Yash</h1>
-<h3 align="center">A passionate Data Scientist and Machine Learning Enthusiast</h3>
+ <div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yourusername&label=Profile%20views&color=0e75b6&style=flat" alt="yk-jha" />
-</p>
+# Hi 👋, I'm Yash Jha
 
-<p align="center">
-  <a href="https://github.com/yk-jha?tab=repositories">
-    <img src="https://img.shields.io/github/followers/yk-jha?label=Follow&style=social" alt="GitHub Followers" />
-  </a>
-</p>
+### Python Developer | AI & Machine Learning Enthusiast
 
----
+Building software, exploring data, and developing intelligent solutions.
 
-- 🌱 I’m currently learning **Deep Learning, NLP, and Deployment of ML models**
-- 💬 Ask me about **Python, Data Analysis, and Machine Learning**
-- 📫 How to reach me: **yjha5965@gmail.com**
-- ⚡ Fun fact: *I love exploring datasets and turning raw data into meaningful insights!*
+B.Tech CSE (AI & ML) · Faridabad, India
+
+[LinkedIn](https://www.linkedin.com/in/yk-jha/) · [GitHub](https://github.com/yk-jha) · [Kaggle](https://www.kaggle.com/uyash1) · [LeetCode](https://leetcode.com/u/uyashjha/)
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=700&color=00C46A&center=true&vCenter=true&width=720&height=40&lines=Python+Development+and+Machine+Learning;Data+Analysis+and+Predictive+Modeling;Building+and+Exploring+Intelligent+Solutions" alt="Focus" />
+
+</div>
 
 ---
 
-### 🚀 My Skills:
-- **Languages:** Python, R, SQL, C++
-- **Libraries/Frameworks:** Pandas, NumPy, Matplotlib
-- **Tools:** Jupyter Notebook, VS Code, Git, Tableau
-- **Other Interests:** Data Visualization, Statistical Analysis, Predictive Modeling
+## About Me
+
+I'm a Computer Science graduate with a specialization in Artificial Intelligence and Machine Learning. I enjoy working with Python, exploring datasets, building predictive models, and developing practical software solutions.
+
+- 🌱 Currently exploring Deep Learning, NLP, and ML model deployment.
+- 💬 Ask me about Python, Data Analysis, Machine Learning, and SQL.
+- 📫 Reach me at **yjha5965@gmail.com**
+- ⚡ I love exploring datasets and turning raw data into meaningful insights!
 
 ---
 
-### 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yk-jha&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yk-jha&theme=radical" alt="GitHub Streak" />
-</p>
+## Projects
+
+### Machine Learning & Data Science
+
+**[Titanic Survival Prediction](https://github.com/yk-jha/codsoft_task_1)**
+
+Predicting passenger survival using machine learning techniques and the Titanic dataset.
+
+**[Movie Rating Prediction](https://github.com/yk-jha/codsoft_task_2)**
+
+Building predictive models to estimate movie ratings using features such as genre, director, and actors.
+
+**[Sales Forecasting](https://github.com/yk-jha/codsoft_task_3)**
+
+Predicting product sales using historical advertising data and regression-based machine learning models.
 
 ---
 
-### 🌟 My Top Projects:
-- 🚢 [**Titanic Survival Prediction**](https://github.com/yk-jha/codsoft_task_1)  
-  Predicting survival on the Titanic using machine learning techniques.
-  
-- 🎥 [**Movie Rating Prediction**](https://github.com/yk-jha/codsoft_task_2)  
-  Estimating movie ratings based on genre, director, and actors.
+## Tech Stack
 
-- 📈 [**Sales Forecasting**](https://github.com/yk-jha/codsoft_task_3)  
-  Forecasting product sales using historical data and regression analysis.
+**Languages:** Python · Java · C++ · SQL · R
 
----
+**Libraries & Frameworks:** Pandas · NumPy · Matplotlib · Scikit-learn · Django · Flask · FastAPI
 
-### 📬 Connect with Me:
-<p align="center">
-  <a href="https://www.linkedin.com/in/yk-jha/"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" /></a>
-  <a href="https://www.kaggle.com/uyash1"><img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Ftwitter.com%2Fkaggle&psig=AOvVaw0mDTCgSLMrbvSafue6J5a0&ust=1733938434343000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLCV2pXenYoDFQAAAAAdAAAAABAE" alt="Kaggle" /></a>
-  <a href="https://leetcode.com/u/uyashjha/"><img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/000000/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" alt="LeetCode" /></a>
-  <a href="yjha5965@gmail.com"><img src="https://img.icons8.com/color/48/000000/gmail.png" alt="Gmail" /></a>
-</p>
+**Tools & Platforms:** Git · GitHub · VS Code · Jupyter Notebook · Tableau · Power BI
+
+**Areas of Interest:** Machine Learning · Data Science · Data Visualization · Predictive Modeling · Backend Development
+
+<div align="center">
+
+[![Tech Stack](https://skillicons.dev/icons?i=python,java,cpp,mysql,django,flask,fastapi,git,github,vscode&perline=5)](https://skillicons.dev)
+
+</div>
 
 ---
 
-### 🛠️ Technologies I Love:
-<p align="center">
-  <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python" />
-  <img src="https://img.icons8.com/color/48/000000/r-project.png" alt="R" />
-  <img src="https://img.icons8.com/color/48/000000/tableau-software.png" alt="Tableau" />
-  <img src="https://img.icons8.com/color/48/000000/git.png" alt="Git" />
-</p>
+## GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=yk-jha&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Stats" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yk-jha&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+
+<img src="https://streak-stats.demolab.com/?user=yk-jha&hide_border=true&theme=transparent" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yk-jha/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/yk-jha)
+
+[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/uyash1)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/uyashjha/)
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:yjha5965@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+**Always learning, building, and improving. 🚀**
+
+</div>
