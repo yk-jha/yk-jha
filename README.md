@@ -31,7 +31,7 @@ I'm a Computer Science graduate with a specialization in Artificial Intelligence
 
 ### Machine Learning & Data Science
 
-**[Titanic Survival Prediction](https://github.com/yk-jha/codsoft_task_1)**
+**Comment Sentiment Analyser**
 
 Predicting passenger survival using machine learning techniques and the Titanic dataset.
 
