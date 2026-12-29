@@ -60,6 +60,9 @@ Predicting product sales using historical advertising data and regression-based 
 ## GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yk-jha&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yk-jha&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top Languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yk-jha&theme=transparent&hide_border=true" alt="GitHub Streak" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yk-jha&theme=transparent" alt="GitHub Profile Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yk-jha&theme=transparent" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yk-jha&theme=transparent" alt="Top Languages" />
 </div>
